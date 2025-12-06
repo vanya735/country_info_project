@@ -1,0 +1,4 @@
+car_id,brand,model,year,available
+1,Tesla,Model 3,2021,True
+2,Toyota,Corolla,2019,False
+3,Ford,Focus,2018,True
